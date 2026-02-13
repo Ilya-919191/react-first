@@ -1,0 +1,26 @@
+.main {
+  height: 88vh;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  background-color: #8795b1;
+}
+
+.main__text {
+  margin-block: 50px;
+}
+
+.main__button {
+  height: 40px;
+  width: 280px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  border: solid 3px #282c34;
+}
+
+.main__button:hover {
+    cursor: pointer;
+    color: #3fffff;
+    font-weight: 700;
+    background-color: #282c34;
+}
